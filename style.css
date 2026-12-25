@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
 
 * {
@@ -1898,4 +1897,286 @@ body {
 .page.active {
     opacity: 1;
     transform: translateY(0);
+}
+
+
+/* ==========================================
+   RESPONSIVIDADE - CONVITE MELISSA
+========================================== */
+
+/* Ajustes gerais */
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px;
+    align-items: flex-start;
+    overflow-x: hidden;
+}
+
+.invitation {
+    width: 100%;
+    max-width: 650px;
+    min-height: 0;
+    height: auto;
+    margin: 0 auto;
+    overflow: visible;
+}
+
+.page {
+    width: 100%;
+    min-width: 0;
+}
+
+/* Cartões principais */
+#page2 .birthday-card,
+#page3 .program-card-main,
+#page4 .final-card,
+.welcome-card {
+    width: 100%;
+    max-width: 520px;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+}
+
+/* Fotografias */
+.photo-frame {
+    width: min(270px, 85%);
+    height: auto;
+    aspect-ratio: 270 / 340;
+}
+
+.photo-frame .photo {
+    width: 100%;
+    height: 100%;
+}
+
+.photo-frame .photo img,
+.garden-photo {
+    max-width: 100%;
+}
+
+/* Contagem decrescente */
+.countdown-items {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.countdown-items div {
+    flex: 1 1 65px;
+    min-width: 0;
+}
+
+/* Programa da festa */
+#page3 .program-card {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+#page3 .program-time {
+    flex: 0 1 110px;
+    min-width: 0;
+    font-size: clamp(13px, 3vw, 17px);
+}
+
+#page3 .program-card > div {
+    flex: 1 1 150px;
+    min-width: 0;
+}
+
+/* Página de boas-vindas */
+#pageWelcome {
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   TELEMÓVEIS
+========================================== */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .invitation {
+        padding: 18px 12px;
+        border-radius: 20px;
+    }
+
+    #page1 {
+        padding: 35px 12px;
+        border-radius: 18px;
+    }
+
+    #page1 h1 {
+        font-size: clamp(36px, 10vw, 48px);
+    }
+
+    #page1 .subtitle {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .luxury-envelope {
+        width: min(290px, 85%);
+        margin-top: 55px;
+    }
+
+    #pageWelcome {
+        padding: 25px 10px;
+    }
+
+    .welcome-card {
+        padding: 28px 18px;
+    }
+
+    .welcome-card h2 {
+        font-size: clamp(25px, 7vw, 32px);
+    }
+
+    #page2 {
+        padding: 20px 5px;
+    }
+
+    #page2 h1 {
+        font-size: clamp(30px, 8vw, 40px);
+    }
+
+    #page2 h2,
+    #page3 h2 {
+        font-size: clamp(25px, 7vw, 30px);
+    }
+
+    .photo-frame {
+        width: min(250px, 85%);
+        margin: 25px auto;
+    }
+
+    .photo-frame::before,
+    .photo-frame::after {
+        width: 85px;
+        height: 85px;
+    }
+
+    .countdown-items div {
+        padding: 12px 6px;
+    }
+
+    .countdown-items span {
+        font-size: 21px;
+    }
+
+    #page3 {
+        padding: 25px 10px !important;
+    }
+
+    #page3 .program-card {
+        padding: 16px 12px !important;
+        gap: 8px;
+    }
+
+    #page3 .program-card h3 {
+        font-size: 14px;
+    }
+
+    #page3 .program-card p {
+        font-size: 12px;
+    }
+
+    #page3 .garden-photo {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 10;
+        object-fit: cover;
+    }
+
+    .page-navigation {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .page-navigation button {
+        flex: 1 1 120px;
+        padding: 12px 10px;
+        margin-top: 15px;
+        font-size: 12px;
+    }
+
+    #page4 {
+        padding: 20px 10px !important;
+        min-height: 100vh !important;
+    }
+
+    #page4 .final-card {
+        padding: 25px 15px;
+    }
+
+    #page4 h2 {
+        font-size: 27px;
+    }
+
+    #page4 .location-section,
+    #page4 .confirmation-section {
+        padding: 15px 12px;
+    }
+
+    #page4 .location-button,
+    #page4 .confirmation-section button {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        font-size: 12px;
+        padding: 13px 10px;
+    }
+
+    #page4 #guestName {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/* Telemóveis muito pequenos */
+@media (max-width: 360px) {
+
+    body {
+        padding: 6px;
+    }
+
+    .invitation {
+        padding: 12px 8px;
+    }
+
+    #page1 h1 {
+        font-size: 35px;
+    }
+
+    .luxury-envelope {
+        height: 165px;
+    }
+
+    .countdown-items {
+        gap: 6px;
+    }
+
+    .countdown-items div {
+        flex-basis: 55px;
+        padding: 10px 4px;
+    }
+
+    #page3 .program-time {
+        flex-basis: 100%;
+    }
 }
