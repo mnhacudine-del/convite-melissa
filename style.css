@@ -1,0 +1,1901 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #d9edff, #ffffff, #b8dcfa);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    overflow-x: hidden;
+}
+
+.invitation {
+    width: 100%;
+    max-width: 650px;
+    min-height: 700px;
+    background: rgba(255, 255, 255, 0.88);
+    border: 2px solid #ffffff;
+    border-radius: 30px;
+    box-shadow: 0 15px 50px rgba(70, 130, 180, 0.18);
+    padding: 50px 30px;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+
+.page {
+    display: none;
+    animation: appear 0.8s ease;
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.page.active {
+    display: block;
+}
+
+.subtitle {
+    color: #6495bd;
+    letter-spacing: 5px;
+    font-size: 12px;
+    margin-top: 60px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    color: #477ba8;
+    font-size: 52px;
+    line-height: 1.2;
+    margin: 25px 0;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    color: #477ba8;
+    font-size: 34px;
+    margin: 30px 0;
+}
+
+.age {
+    color: #79a9d1;
+    font-size: 19px;
+    margin-bottom: 40px;
+}
+
+p {
+    color: #6386a5;
+    line-height: 2;
+    margin: 12px 0;
+}
+
+button {
+    background: linear-gradient(135deg, #8bbde7, #548fc5);
+    color: white;
+    border: none;
+    padding: 15px 32px;
+    border-radius: 30px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 35px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(84, 143, 197, 0.3);
+}
+
+.photo {
+    width: 220px;
+    height: 260px;
+    margin: 20px auto;
+    border: 6px solid white;
+    border-radius: 120px 120px 25px 25px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(80, 130, 180, 0.2);
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 500px) {
+    .invitation {
+        min-height: 650px;
+        padding: 35px 20px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    h2 {
+        font-size: 29px;
+    }
+}
+
+
+.decorations {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.decorations span {
+    position: absolute;
+    color: #83b9e8;
+    font-size: 25px;
+    opacity: 0.65;
+    animation: float 6s ease-in-out infinite;
+}
+
+.decorations span:nth-child(1) {
+    top: 10%;
+    left: 8%;
+}
+
+.decorations span:nth-child(2) {
+    top: 25%;
+    right: 10%;
+    animation-delay: 1s;
+}
+
+.decorations span:nth-child(3) {
+    bottom: 15%;
+    left: 12%;
+    animation-delay: 2s;
+}
+
+.decorations span:nth-child(4) {
+    bottom: 12%;
+    right: 8%;
+    animation-delay: 3s;
+}
+
+.decorations span:nth-child(5) {
+    top: 55%;
+    left: 5%;
+    animation-delay: 2s;
+}
+
+.decorations span:nth-child(6) {
+    top: 8%;
+    right: 25%;
+    animation-delay: 4s;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-20px) rotate(15deg);
+    }
+}
+
+.invitation {
+    z-index: 1;
+}
+
+
+.envelope-container {
+    margin: 45px auto 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.envelope {
+    position: relative;
+    width: 230px;
+    height: 155px;
+    margin: 0;
+    padding: 0;
+    border: none;
+    border-radius: 5px;
+    background: transparent;
+    box-shadow: none;
+    cursor: pointer;
+    perspective: 800px;
+    overflow: visible;
+}
+
+.envelope:hover {
+    transform: translateY(-5px);
+    box-shadow: none;
+}
+
+.envelope-back {
+    position: absolute;
+    inset: 0;
+    background: #b9d9f5;
+    border-radius: 5px;
+    z-index: 1;
+}
+
+.letter {
+    position: absolute;
+    width: 85%;
+    height: 120px;
+    left: 7.5%;
+    bottom: 12px;
+    background: white;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #548fc5;
+    z-index: 2;
+    transition: transform 0.7s ease;
+}
+
+.letter span {
+    font-size: 35px;
+}
+
+.letter small {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.envelope-front {
+    position: absolute;
+    inset: 0;
+    background: #91bee5;
+    clip-path: polygon(0 0, 50% 58%, 100% 0, 100% 100%, 0 100%);
+    z-index: 3;
+}
+
+.envelope-flap {
+    position: absolute;
+    inset: 0;
+    background: #d6eaff;
+    clip-path: polygon(0 0, 100% 0, 50% 65%);
+    transform-origin: top;
+    transition: transform 0.6s ease;
+    z-index: 4;
+}
+
+.envelope:hover .envelope-flap {
+    transform: rotateX(180deg);
+}
+
+.envelope-hint {
+    font-size: 13px;
+    color: #709cc2;
+    margin-top: 18px;
+}
+
+.countdown {
+    margin: 30px auto;
+}
+
+.countdown h3 {
+    color: #6495bd;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.countdown-items {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.countdown-items div {
+    background: #eaf4ff;
+    border: 1px solid #c6e0f7;
+    border-radius: 15px;
+    padding: 15px 12px;
+    min-width: 75px;
+}
+
+.countdown-items span {
+    display: block;
+    font-size: 25px;
+    color: #477ba8;
+    font-weight: 600;
+}
+
+.countdown-items small {
+    color: #7198b9;
+    font-size: 10px;
+}
+
+
+.program-intro {
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.program-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+/* CARTÕES FLORAIS AZUIS */
+
+.program-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-align: left;
+
+    position: relative;
+    overflow: hidden;
+
+    min-height: 110px;
+    padding: 20px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(13, 65, 125, 0.82),
+            rgba(40, 105, 165, 0.48)
+        ),
+        url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1000&q=85");
+
+    background-size: cover;
+    background-position: center;
+
+    border: 2px solid #d5eaff;
+    border-radius: 22px;
+
+    box-shadow: 0 8px 22px rgba(50, 105, 160, 0.2);
+}
+
+.program-time {
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    min-width: 60px;
+}
+
+.program-card h3 {
+    color: white;
+    font-size: 16px;
+}
+
+.program-card p {
+    color: #f0f7ff;
+    font-size: 12px;
+    margin: 5px 0 0;
+    line-height: 1.5;
+}
+
+.program-card:hover {
+    transform: translateY(-4px);
+    transition: 0.3s ease;
+}
+
+
+.final-decoration {
+    font-size: 28px;
+    margin: 25px 0;
+}
+
+.event-details {
+    background: #eef6ff;
+    border: 1px solid #d2e7fa;
+    border-radius: 20px;
+    padding: 18px;
+    max-width: 350px;
+    margin: 25px auto;
+}
+
+.event-details p {
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.rsvp-message {
+    font-size: 13px;
+    max-width: 320px;
+    margin: 20px auto;
+}
+
+.rsvp-button {
+    display: inline-block;
+    background: linear-gradient(135deg, #8bbde7, #548fc5);
+    color: white;
+    text-decoration: none;
+    padding: 15px 28px;
+    border-radius: 30px;
+    margin-top: 15px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.rsvp-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(84, 143, 197, 0.3);
+}
+
+
+/* NOVO VISUAL BLUE DREAM */
+
+body {
+    background:
+        linear-gradient(
+            135deg,
+            rgba(218, 237, 255, 0.72),
+            rgba(255, 255, 255, 0.82),
+            rgba(181, 215, 247, 0.72)
+        ),
+        url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=2000&q=85");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* Cartão principal */
+.invitation {
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(14px);
+    border: 2px solid rgba(255, 255, 255, 0.95);
+    border-radius: 32px;
+    box-shadow: 0 20px 60px rgba(55, 105, 155, 0.22);
+}
+
+/* Títulos mais elegantes */
+h1 {
+    color: #386b9c;
+    text-shadow: 1px 2px 8px rgba(125, 177, 220, 0.2);
+}
+
+h2 {
+    color: #477ba8;
+}
+
+/* Decoração floral */
+.invitation::before,
+.invitation::after {
+    content: "❀";
+    position: absolute;
+    color: #91bce2;
+    font-size: 75px;
+    opacity: 0.25;
+    pointer-events: none;
+}
+
+.invitation::before {
+    top: 5px;
+    left: 12px;
+    transform: rotate(-25deg);
+}
+
+.invitation::after {
+    bottom: 5px;
+    right: 12px;
+    transform: rotate(25deg);
+}
+
+/* Cartões com efeito de vidro */
+.program-card,
+.event-details {
+    background: rgba(235, 246, 255, 0.85);
+    backdrop-filter: blur(8px);
+    border: 1px solid #d2e7fa;
+    box-shadow: 0 5px 18px rgba(100, 150, 195, 0.09);
+}
+
+/* Botões */
+button,
+.rsvp-button {
+    box-shadow: 0 7px 20px rgba(75, 132, 185, 0.2);
+}
+
+button:hover,
+.rsvp-button:hover {
+    filter: brightness(1.07);
+}
+
+/* CARTÕES FLORAIS BLUE DREAM */
+
+.program-card {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    background:
+        linear-gradient(
+            110deg,
+            rgba(255, 255, 255, 0.97),
+            rgba(224, 240, 255, 0.88)
+        );
+
+    border: 1px solid #d5e8fa;
+    border-radius: 22px;
+    padding: 25px 20px;
+    margin: 18px 0;
+
+    box-shadow: 0 8px 25px rgba(74, 126, 174, 0.13);
+}
+
+/* Flores fotográficas nos cartões */
+.program-card::after {
+    content: "";
+    position: absolute;
+    right: -12px;
+    top: -15px;
+
+    width: 115px;
+    height: 115px;
+
+    background-image: url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=400&q=85");
+    background-size: cover;
+    background-position: center;
+
+    border-radius: 50%;
+    opacity: 0.28;
+    pointer-events: none;
+}
+
+/* Conteúdo acima da decoração */
+.program-card > * {
+    position: relative;
+    z-index: 1;
+}
+
+.program-time {
+    color: #477ba8;
+    font-weight: bold;
+    font-size: 18px;
+    min-width: 55px;
+}
+
+.program-card h3 {
+    color: #386b9c;
+    margin-bottom: 5px;
+}
+
+.program-card p {
+    color: #61758a;
+    font-size: 13px;
+}
+
+/* CORREÇÃO DEFINITIVA DOS CARTÕES FLORAIS */
+
+.program-list .program-card {
+    background-image:
+        linear-gradient(
+            rgba(12, 65, 125, 0.55),
+            rgba(12, 65, 125, 0.55)
+        ),
+        url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1000&q=85") !important;
+
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+
+    background-color: #477ba8 !important;
+    border: 2px solid #d9edff !important;
+    border-radius: 22px !important;
+    min-height: 110px !important;
+    padding: 20px !important;
+    box-shadow: 0 8px 25px rgba(30, 85, 145, 0.3) !important;
+}
+
+.program-list .program-card h3,
+.program-list .program-card p,
+.program-list .program-card .program-time {
+    color: white !important;
+    position: relative;
+    z-index: 2;
+}
+
+/* =================================
+   BLUE GLAMOUR - PÁGINA 1
+================================= */
+
+#page1 {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    background:
+        linear-gradient(
+            135deg,
+            rgba(8, 42, 91, 0.90),
+            rgba(39, 101, 165, 0.78),
+            rgba(10, 49, 103, 0.90)
+        ),
+        url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1600&q=85");
+
+    background-size: cover;
+    background-position: center;
+    border-radius: 28px;
+    padding: 55px 25px;
+}
+
+/* Flores decorativas */
+#page1::before,
+#page1::after {
+    content: "";
+    position: absolute;
+    width: 170px;
+    height: 170px;
+    background-image: url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=500&q=85");
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    opacity: 0.75;
+    z-index: -1;
+}
+
+#page1::before {
+    top: -65px;
+    left: -65px;
+}
+
+#page1::after {
+    bottom: -65px;
+    right: -65px;
+}
+
+/* Letras da primeira página */
+#page1 .subtitle {
+    color: #d9edff;
+    letter-spacing: 5px;
+}
+
+#page1 h1 {
+    color: white;
+    font-size: 48px;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+#page1 .age {
+    color: #e6f3ff;
+    font-size: 19px;
+    letter-spacing: 2px;
+}
+
+#page1 .envelope-hint {
+    color: white;
+    font-weight: 500;
+}
+
+/* ENVELOPE BLUE GLAMOUR */
+
+#page1 .envelope {
+    position: relative;
+    width: 230px;
+    height: 155px;
+    background: linear-gradient(145deg, #a9d5fa, #397dbb, #174b83);
+    border: 2px solid #e5f3ff;
+    border-radius: 12px;
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.35),
+        0 0 20px rgba(210, 235, 255, 0.35);
+    cursor: pointer;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+#page1 .envelope:hover {
+    transform: translateY(-8px) scale(1.04);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.4);
+}
+
+#page1 .letter {
+    background: linear-gradient(135deg, #ffffff, #e5f2ff);
+    border: 1px solid #b9d9f5;
+    border-radius: 8px;
+    color: #285b91;
+}
+
+#page1 .letter small {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+#page1 .envelope-hint {
+    margin-top: 25px;
+    letter-spacing: 1px;
+    animation: glamourPulse 2s infinite;
+}
+
+@keyframes glamourPulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.6;
+    }
+}
+
+
+/* =====================================
+   BLUE GLAMOUR - ENVELOPE DE LUXO
+===================================== */
+
+#page1 {
+    background:
+        linear-gradient(rgba(3, 24, 65, 0.76), rgba(8, 39, 91, 0.82)),
+        url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1600&q=90") center/cover !important;
+
+    color: white;
+    border-radius: 28px;
+    padding: 45px 15px;
+    overflow: hidden;
+}
+
+#page1 .glamour-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+#page1 .subtitle {
+    color: #e2efff;
+    letter-spacing: 5px;
+    font-size: 12px;
+}
+
+#page1 h1 {
+    color: white;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(42px, 9vw, 65px);
+    text-shadow: 0 4px 20px #071c48;
+    line-height: 1.1;
+}
+
+#page1 .age {
+    color: #e3cfa4;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+/* ENVELOPE */
+
+.luxury-envelope {
+    position: relative;
+    display: block;
+    width: min(290px, 85vw);
+    height: 195px;
+    margin: 65px auto 25px;
+
+    border: 2px solid #d8e9ff;
+    border-radius: 8px;
+
+    background:
+        linear-gradient(145deg, #397ac0, #092b61 55%, #164d8c);
+
+    box-shadow:
+        0 25px 45px rgba(0,0,0,0.45),
+        inset 0 0 25px rgba(255,255,255,0.15);
+
+    cursor: pointer;
+    perspective: 900px;
+    isolation: isolate;
+    transition: transform .4s ease;
+}
+
+.luxury-envelope:hover {
+    transform: translateY(-8px) scale(1.03);
+}
+
+/* Cartão que aparece dentro do envelope */
+
+.envelope-card {
+    position: absolute;
+    z-index: -1;
+    left: 8%;
+    top: -65px;
+    width: 84%;
+    height: 150px;
+
+    background: linear-gradient(135deg, #fff, #dcecff);
+    border: 2px solid #d7bd8b;
+    border-radius: 5px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    color: #143b70;
+    transition: transform .6s ease;
+}
+
+.card-heart {
+    font-family: "Playfair Display", serif;
+    font-size: 42px;
+    font-weight: bold;
+    color: #17477e;
+}
+
+.card-message {
+    font-family: "Playfair Display", serif;
+    font-style: italic;
+    font-size: 17px;
+}
+
+/* Corpo de veludo */
+
+.envelope-body {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+
+    background:
+        linear-gradient(135deg, #397ac0, #0a2e66 65%, #1b5795);
+
+    border-radius: 6px;
+}
+
+/* Aba superior */
+
+.envelope-flap {
+    position: absolute;
+    z-index: 3;
+    top: -1px;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(145deg, #75a9df, #174a84);
+
+    clip-path: polygon(0 0, 100% 0, 50% 60%);
+
+    border-top: 2px solid #dcecff;
+    transform-origin: top;
+    transition: transform .7s ease;
+}
+
+/* Laço de cetim */
+
+.envelope-ribbon {
+    position: absolute;
+    z-index: 4;
+    width: 100%;
+    height: 28px;
+    top: 70%;
+    left: 0;
+
+    background: linear-gradient(
+        180deg,
+        #dcecff,
+        #4384c5,
+        #0a2d61
+    );
+
+    box-shadow: 0 3px 8px rgba(0,0,0,.3);
+}
+
+/* Selo com inicial */
+
+.envelope-seal {
+    position: absolute;
+    z-index: 5;
+    top: 58%;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 58px;
+    height: 58px;
+
+    border-radius: 50%;
+    border: 3px solid #f3e3bb;
+
+    background: radial-gradient(circle, #3c83c8, #082c64);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #fff2d2;
+    font-family: "Playfair Display", serif;
+    font-size: 27px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,.4);
+}
+
+.envelope-hint {
+    color: white;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-top: 35px;
+}
+
+/* ANIMAÇÃO DE ABERTURA DO ENVELOPE */
+
+.luxury-envelope.opening {
+    pointer-events: none;
+}
+
+.luxury-envelope.opening .envelope-flap {
+    transform: rotateX(180deg);
+}
+
+.luxury-envelope.opening .envelope-card {
+    transform: translateY(-110px);
+    transition: transform 0.9s ease 0.2s;
+}
+
+.luxury-envelope.opening .envelope-seal {
+    opacity: 0;
+    transform: translateX(-50%) scale(0.3);
+    transition: all 0.3s ease;
+}
+
+.luxury-envelope.opening .envelope-ribbon {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+/* MOLDURA FLORAL DA MELISSA */
+
+.photo-frame {
+    width: 270px;
+    height: 340px;
+    margin: 35px auto;
+    padding: 12px;
+    border-radius: 180px;
+    background:
+        linear-gradient(135deg, #ffffff, #b9d8f5, #e8f3ff);
+    border: 3px solid #d6e8fa;
+    box-shadow:
+        0 0 20px rgba(76, 139, 204, 0.35),
+        inset 0 0 15px rgba(255, 255, 255, 0.9);
+}
+
+.photo-frame .photo {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 180px;
+    border: 4px solid white;
+}
+
+.photo-frame .photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.photo-frame {
+    position: relative;
+    isolation: isolate;
+}
+
+.photo-frame::before,
+.photo-frame::after {
+    content: "";
+    position: absolute;
+    width: 125px;
+    height: 125px;
+    background-image:
+        linear-gradient(rgba(15, 55, 110, 0.15), rgba(255,255,255,0.1)),
+        url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=400&q=85");
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    z-index: 2;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.2);
+    filter: grayscale(100%) sepia(30%) hue-rotate(175deg) saturate(180%);
+}
+
+.photo-frame::before {
+    top: -35px;
+    left: -45px;
+}
+
+.photo-frame::after {
+    bottom: -35px;
+    right: -45px;
+}
+
+/* =================================
+   TEMA DREAMY BLUE - MELISSA
+================================= */
+
+:root {
+    --blue-dark: #477eae;
+    --blue-main: #8dbce5;
+    --blue-light: #dceeff;
+    --blue-pale: #f2f8ff;
+    --white: #ffffff;
+    --silver: #c8d2df;
+    --silver-dark: #8999ad;
+    --text-color: #365573;
+}
+
+/* Fundo geral */
+
+body {
+    background:
+        linear-gradient(
+            135deg,
+            #eaf5ff,
+            #ffffff,
+            #dcecff
+        ) !important;
+}
+
+/* Cartão principal */
+
+.invitation {
+    background: rgba(255, 255, 255, 0.96);
+    border: 1px solid var(--silver);
+    box-shadow: 0 15px 45px rgba(75, 120, 165, 0.18);
+}
+
+/* Títulos das páginas */
+
+.page h1,
+.page h2 {
+    color: var(--blue-dark);
+}
+
+/* Textos secundários */
+
+.page p {
+    color: var(--text-color);
+}
+
+/* Botões gerais */
+
+.page button {
+    background: linear-gradient(
+        135deg,
+        #a9d1f3,
+        #659acb
+    );
+    color: white;
+    border: 1px solid #d4e2f1;
+    border-radius: 30px;
+    padding: 12px 25px;
+    box-shadow: 0 5px 15px rgba(75, 120, 165, 0.2);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.page button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(75, 120, 165, 0.3);
+}
+
+/* FLORES DREAMY BLUE */
+
+.page {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* Decoração floral dos cantos */
+
+.page::before,
+.page::after {
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    background-image:
+        linear-gradient(
+            rgba(210, 231, 250, 0.10),
+            rgba(255, 255, 255, 0.10)
+        ),
+        url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=500&q=85");
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    opacity: 0.65;
+    filter: hue-rotate(175deg) saturate(65%);
+    z-index: -1;
+    pointer-events: none;
+}
+
+.page::before {
+    top: -65px;
+    left: -65px;
+}
+
+.page::after {
+    bottom: -65px;
+    right: -65px;
+}
+
+/* Conteúdo acima da decoração */
+
+.page > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* FUNDOS INDIVIDUAIS DAS 4 PAGINAS */
+
+#page1 {
+    background:
+        linear-gradient(rgba(12, 48, 90, 0.45), rgba(12, 48, 90, 0.45)),
+        url("images/fundo1.jpg") center/cover no-repeat;
+}
+
+#page2 {
+    background:
+        linear-gradient(rgba(220, 239, 255, 0.65), rgba(255, 255, 255, 0.65)),
+        url("images/fundo2.jpg") center/cover no-repeat;
+}
+
+#page3 {
+    background:
+        linear-gradient(rgba(220, 239, 255, 0.65), rgba(255, 255, 255, 0.65)),
+        url("images/fundo3.jpg") center/cover no-repeat;
+}
+
+#page4 {
+    background:
+        linear-gradient(rgba(220, 239, 255, 0.65), rgba(255, 255, 255, 0.65)),
+        url("images/fundo4.jpg") center/cover no-repeat;
+}
+
+/* CORREÇÃO DO FUNDO DA PÁGINA 1 */
+
+#page1 {
+    background:
+        linear-gradient(
+            rgba(12, 48, 90, 0.35),
+            rgba(12, 48, 90, 0.35)
+        ),
+        url("images/fundo1.jpg") center/cover no-repeat !important;
+}
+
+/* =====================================
+   PÁGINA 1 - DREAMY BLUE LUXURY
+===================================== */
+
+#page1 {
+    position: relative;
+    min-height: 650px;
+    padding: 65px 25px !important;
+    overflow: hidden;
+    isolation: isolate;
+    border: 2px solid #d5e5f5;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(17, 61, 105, 0.48),
+            rgba(80, 139, 190, 0.28),
+            rgba(17, 61, 105, 0.48)
+        ),
+        url("images/fundo1.jpg") center/cover no-repeat !important;
+}
+
+/* Moldura interior */
+
+#page1::before {
+    content: "";
+    position: absolute;
+    inset: 15px;
+    border: 1px solid rgba(255,255,255,0.75);
+    border-radius: 18px;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Conteúdo */
+
+#page1 .glamour-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+/* Texto superior */
+
+#page1 .subtitle {
+    color: #ffffff;
+    font-size: 12px;
+    letter-spacing: 6px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+    margin-bottom: 22px;
+}
+
+/* Nome da aniversariante */
+
+#page1 h1 {
+    color: #ffffff;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(42px, 9vw, 65px);
+    line-height: 1.12;
+    text-shadow:
+        0 3px 5px rgba(0,0,0,0.35),
+        0 0 20px rgba(255,255,255,0.35);
+}
+
+/* Idade */
+
+#page1 .age {
+    color: #e7f3ff;
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+    letter-spacing: 3px;
+    margin-top: 15px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+/* Envelope mais sofisticado */
+
+#page1 .luxury-envelope {
+    border: 2px solid #e4edf8;
+    box-shadow:
+        0 25px 45px rgba(0,0,0,0.38),
+        0 0 25px rgba(220,240,255,0.35),
+        inset 0 0 20px rgba(255,255,255,0.2);
+}
+
+/* Instrução */
+
+#page1 .envelope-hint {
+    color: #ffffff;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-top: 35px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+/* REMOVER FLORES DOS CANTOS DA PÁGINA 1 */
+
+#page1::after {
+    display: none !important;
+}
+
+#page1::before {
+    background-image: none !important;
+}
+
+#page1::before {
+    display: none !important;
+}
+
+#page1 h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 58px;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: 2px;
+    color: #ffffff;
+    text-shadow:
+        0 3px 8px rgba(12, 48, 90, 0.55),
+        0 0 18px rgba(220, 240, 255, 0.8);
+    margin: 20px 0;
+}
+
+/* CARTÃO DA MELISSA - PÁGINA 2 */
+.birthday-card {
+    width: 90%;
+    max-width: 430px;
+    margin: 25px auto;
+    padding: 30px 20px;
+    background: rgba(255, 255, 255, 0.88);
+    border: 2px solid rgba(190, 218, 245, 0.9);
+    border-radius: 25px;
+    box-shadow: 0 12px 35px rgba(50, 100, 150, 0.2);
+    backdrop-filter: blur(8px);
+    text-align: center;
+}
+
+.birthday-card h1 {
+    color: #315b91;
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    margin: 20px 0 8px;
+    text-shadow: 0 2px 5px rgba(120, 160, 200, 0.2);
+}
+
+.birthday-age {
+    color: #6686aa;
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin-top: 5px;
+}
+
+
+/* =================================
+   PÁGINA 2 - CARTÃO DREAMY BLUE
+================================= */
+
+#page2 {
+    background: linear-gradient(145deg, #eaf5ff, #d6eaff, #f8fbff) !important;
+    padding: 35px 15px !important;
+}
+
+/* Remover decorações exteriores */
+#page2::before,
+#page2::after {
+    display: none !important;
+}
+
+/* Cartão principal */
+#page2 .birthday-card {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 35px 22px;
+    background: rgba(255, 255, 255, 0.97);
+    border: 2px solid #c5dff5;
+    border-radius: 28px;
+    box-shadow: 0 15px 40px rgba(57, 103, 148, 0.18);
+    text-align: center;
+}
+
+/* Título */
+#page2 .birthday-card h2 {
+    color: #527da9;
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    margin: 10px 0 25px;
+}
+
+/* Remover flores circulares da fotografia */
+#page2 .photo-frame::before,
+#page2 .photo-frame::after {
+    display: none !important;
+}
+
+/* Fotografia */
+#page2 .photo-frame {
+    margin: 20px auto;
+}
+
+/* Nome */
+#page2 .birthday-card h1 {
+    color: #315b91;
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    margin: 22px 0 8px;
+}
+
+/* Idade */
+#page2 .birthday-age {
+    color: #6686aa;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* Contagem decrescente */
+#page2 .countdown {
+    margin: 25px auto;
+}
+
+#page2 .countdown h3 {
+    color: #527da9;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+}
+
+#page2 .countdown-items {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#page2 .countdown-items div {
+    background: #eaf4ff;
+    border: 1px solid #c7def3;
+    border-radius: 15px;
+    padding: 15px 10px;
+    min-width: 65px;
+}
+
+#page2 .countdown-items span {
+    color: #315b91;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+#page2 .countdown-items small {
+    display: block;
+    color: #6686aa;
+    font-size: 11px;
+}
+
+/* Mensagem final */
+#page2 .birthday-card > p:last-of-type {
+    color: #527da9;
+    margin: 20px 0;
+}
+
+
+/* PÁGINA 3 - PROGRAMA DREAMY BLUE */
+
+#page3 {
+    padding: 30px 15px !important;
+}
+
+#page3::before,
+#page3::after {
+    display: none !important;
+}
+
+.program-card-main {
+    width: 100%;
+    max-width: 480px;
+    margin: auto;
+    padding: 30px 22px;
+    background: rgba(255,255,255,0.96);
+    border: 2px solid #c5dff5;
+    border-radius: 28px;
+    box-shadow: 0 12px 35px rgba(57,103,148,0.16);
+    text-align: center;
+}
+
+#page3 h2 {
+    color: #315b91;
+    font-family: 'Playfair Display', serif;
+}
+
+.program-intro {
+    color: #6686aa;
+    margin-bottom: 25px;
+}
+
+#page3 .program-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#page3 .program-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 17px;
+    background: #eff7ff;
+    border: 1px solid #d2e5f7;
+    border-radius: 16px;
+    text-align: left;
+}
+
+#page3 .program-time {
+    color: #315b91;
+    font-weight: bold;
+    min-width: 105px;
+    font-size: 13px;
+}
+
+#page3 .program-card h3 {
+    color: #315b91;
+    font-size: 15px;
+    margin: 0 0 5px;
+}
+
+#page3 .program-card p {
+    color: #7189a5;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* CARTÃO DA LOCALIZAÇÃO */
+
+.garden-location {
+    margin: 28px 0;
+    padding: 23px 17px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #dceeff, #f8fbff);
+    border: 1px solid #c1d9ef;
+}
+
+.garden-label {
+    color: #7899ba;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.garden-location h3 {
+    color: #315b91;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+}
+
+.garden-location p {
+    color: #6686aa;
+}
+
+.garden-map-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: fit-content;
+    margin: 18px auto 0;
+    padding: 13px 20px;
+    border-radius: 30px;
+    background: #477eaf;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(49,91,145,0.2);
+}
+
+.garden-map-button:hover {
+    background: #315b91;
+}
+
+.map-arrow {
+    font-size: 20px;
+}
+
+
+/* PÁGINA 3 - CONTEÚDO SOBRE A FOTOGRAFIA */
+
+#page3 {
+    background:
+        linear-gradient(
+            rgba(12, 48, 90, 0.38),
+            rgba(12, 48, 90, 0.38)
+        ),
+        url("images/fundo3.jpg") center/cover no-repeat !important;
+
+    padding: 35px 18px !important;
+}
+
+/* Remover o cartão branco */
+#page3 .program-card-main {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+}
+
+/* Títulos */
+#page3 h2,
+#page3 .program-intro,
+#page3 .program-card h3,
+#page3 .program-card p {
+    color: #ffffff !important;
+    text-shadow: 0 2px 5px rgba(0, 25, 55, 0.8);
+}
+
+/* Horários */
+#page3 .program-card {
+    background: rgba(255, 255, 255, 0.16) !important;
+    border: 1px solid rgba(255, 255, 255, 0.55) !important;
+    backdrop-filter: blur(5px);
+}
+
+/* Texto dos horários */
+#page3 .program-time {
+    color: #ffffff !important;
+    text-shadow: 0 2px 5px rgba(0, 25, 55, 0.8);
+}
+
+#page3::before,
+#page3::after {
+    display: none !important;
+}
+
+#page3 .program-card-main::before,
+#page3 .program-card-main::after {
+    display: none !important;
+}
+
+#page3 .program-card::before,
+#page3 .program-card::after,
+#page3 .program-card h3::before,
+#page3 .program-card h3::after {
+    content: none !important;
+    display: none !important;
+    background: none !important;
+}
+
+#page3 h2 {
+    color: #1e5b96 !important;
+    text-shadow: 0 1px 4px rgba(255, 255, 255, 0.8);
+}
+
+/* FOTOGRAFIA DO JARDIM */
+
+.garden-preview {
+    text-align: center;
+    margin: 25px auto;
+    width: 100%;
+}
+
+.garden-preview h3 {
+    color: #1e5b96 !important;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+}
+
+.down-arrow {
+    color: #ffffff;
+    font-size: 42px;
+    font-weight: bold;
+    animation: arrowDown 1s infinite;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+@keyframes arrowDown {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(10px);
+    }
+}
+
+.garden-photo {
+    width: 100%;
+    max-width: 390px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid white;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+.garden-preview p {
+    color: white !important;
+    font-weight: bold;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.6);
+}
+
+#page4 {
+    min-height: 100vh !important;
+    width: 100%;
+    background:
+        linear-gradient(rgba(12, 48, 90, 0.15), rgba(12, 48, 90, 0.15)),
+        url("images/fundo4.jpg") center center / 100% 100% no-repeat !important;
+    padding: 0 !important;
+}
+
+#page4::before,
+#page4::after {
+    display: none !important;
+}
+
+/* PÁGINA 4 - DREAMY BLUE */
+
+#page4 {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(15, 55, 95, 0.35), rgba(15, 55, 95, 0.35)),
+        url("images/fundo4.jpg") center / cover no-repeat !important;
+
+    justify-content: center;
+    align-items: center;
+    padding: 35px 20px !important;
+}
+
+#page4.active {
+    display: flex;
+}
+
+#page4::before,
+#page4::after {
+    display: none !important;
+}
+
+#page4 .final-card {
+    width: 100%;
+    max-width: 520px;
+    padding: 35px 25px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.90);
+    border: 2px solid #d5e7f7;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(10, 40, 75, 0.25);
+}
+
+#page4 .subtitle {
+    color: #477eaf;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+#page4 h2 {
+    color: #285b8c;
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+}
+
+#page4 .final-message {
+    color: #607b96;
+    line-height: 1.7;
+}
+
+#page4 h3 {
+    color: #326b9e;
+    margin-bottom: 12px;
+}
+
+#page4 .location-section,
+#page4 .confirmation-section {
+    margin-top: 28px;
+    padding: 20px;
+    background: rgba(225, 240, 253, 0.75);
+    border-radius: 18px;
+}
+
+#page4 .location-section p {
+    color: #526d87;
+    line-height: 1.6;
+}
+
+#page4 .location-button,
+#page4 .confirmation-section button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 13px 20px;
+    background: #477eaf;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#page4 #guestName {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #b7d2e9;
+    border-radius: 12px;
+    outline: none;
+    font-size: 14px;
+}
+
+#page4 .final-signature {
+    color: #477eaf;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    margin-top: 30px;
+    line-height: 1.7;
+}
+
+/* PÁGINA DE BOAS-VINDAS */
+#pageWelcome {
+    min-height: 100vh;
+    background:
+    linear-gradient(
+        rgba(20, 65, 110, 0.08),
+        rgba(20, 65, 110, 0.08)
+    ),
+    url("images/boas-vindas.jpg") center 35% / cover no-repeat;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+#pageWelcome.active {
+    display: flex;
+}
+
+.welcome-card {
+    width: 100%;
+    max-width: 520px;
+    padding: 40px 28px;
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.97);
+    border: 2px solid #ffffff;
+    border-radius: 25px;
+
+    box-shadow: 0 15px 45px rgba(10, 40, 75, 0.20);
+}
+
+.welcome-card .subtitle {
+    color: #477eaf;
+    letter-spacing: 3px;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.welcome-card h2 {
+    color: #285b8c;
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin: 20px 0;
+}
+
+.welcome-card p {
+    color: #607b96;
+    line-height: 1.8;
+}
+
+.welcome-card button {
+    margin-top: 25px;
+    padding: 13px 30px;
+    background: #477eaf;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+@media (max-width: 600px) {
+    #page4 .final-card {
+        padding: 25px 18px;
+        border-radius: 20px;
+    }
+
+    #page4 h2 {
+        font-size: 28px;
+    }
+
+    #page4 .location-section,
+    #page4 .confirmation-section {
+        padding: 16px;
+    }
+
+    #page4 .location-button,
+    #page4 .confirmation-section button {
+        width: 100%;
+        font-size: 13px;
+    }
+
+    #page4 #guestName {
+        box-sizing: border-box;
+    }
+}
+
+@media (max-width: 600px) {
+    #page3 {
+        padding: 25px 15px;
+        background-position: center;
+    }
+
+    #page3 h2 {
+        font-size: 28px;
+    }
+
+    #page3 .garden-photo {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        border-radius: 18px;
+    }
+}
+
+
+.page {
+    opacity: 0;
+    transform: translateY(12px);
+}
+
+.page.active {
+    opacity: 1;
+    transform: translateY(0);
+}

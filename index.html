@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Melissa Buleza | 12 Anos</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="decorations">
+</div>
+
+
+    <main class="invitation">
+
+        
+<!-- Página 1: Blue Glamour -->
+<section class="page active" id="page1">
+
+    <div class="glamour-content">
+
+        <p class="subtitle">YOU ARE INVITED TO</p>
+
+        <h1>Melissa's<br>Birthday</h1>
+
+        <p class="age">12 anos de magia</p>
+
+        <div class="envelope-container">
+
+            <button class="luxury-envelope"
+                    onclick="showWelcomePage()"
+                    aria-label="Abrir convite">
+
+                <div class="envelope-card">
+                    <span class="card-heart">M</span>
+                    <span class="card-message">You're invited!</span>
+                </div>
+
+                <div class="envelope-body"></div>
+
+                <div class="envelope-flap"></div>
+
+                <div class="envelope-ribbon"></div>
+
+                <div class="envelope-seal">M</div>
+
+            </button>
+
+            <p class="envelope-hint">
+                TOCA NO ENVELOPE PARA ABRIR
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="page" id="pageWelcome">
+
+    <div class="welcome-card">
+
+        <p class="subtitle">UM CONVITE ESPECIAL</p>
+
+        <h2>Seja bem-vindo(a)!</h2>
+
+        <p>
+            Que bom ter-te connosco!
+            A Melissa preparou este convite
+            especialmente para ti.
+        </p>
+
+        <p>
+            Esperamos celebrar este dia tão especial contigo!
+        </p>
+
+       <button onclick="showPage(2)">
+    Continuar →
+</button>
+
+    </div>
+
+</section>
+
+<!-- Página 2 -->
+<section class="page" id="page2">
+
+    <div class="birthday-card">
+
+        <p class="subtitle">A SPECIAL CELEBRATION</p>
+
+        <h2>Uma celebração especial</h2>
+
+        <div class="photo-frame">
+            <div class="photo">
+                <img src="images/fundo2.jpg"
+     alt="Imagem da celebração">
+            </div>
+        </div>
+
+        <h1>Melissa Buleza</h1>
+
+        <p class="birthday-age">12 anos de alegria e sonhos!</p>
+
+        <div class="countdown">
+            <h3>Faltam apenas...</h3>
+
+            <div class="countdown-items">
+                <div><span id="days">00</span><small>Dias</small></div>
+                <div><span id="hours">00</span><small>Horas</small></div>
+                <div><span id="minutes">00</span><small>Minutos</small></div>
+                <div><span id="seconds">00</span><small>Segundos</small></div>
+            </div>
+        </div>
+
+        <p>Estamos à tua espera para celebrar! 💙</p>
+
+        <button onclick="nextPage(3)">Próxima página →</button>
+
+    </div>
+
+</section>
+
+        
+        
+
+<!-- Página 3 -->
+
+<section class="page" id="page3">
+
+    <div class="program-card-main">
+
+        <p class="subtitle">LET'S CELEBRATE!</p>
+
+        <h2>Programa da festa</h2>
+
+        <p class="program-intro">
+            Uma tarde cheia de alegria, carinho e momentos especiais!
+        </p>
+
+        <div class="program-list">
+
+            <div class="program-card">
+                <span class="program-time">13:00 – 14:00</span>
+                <div>
+                    <h3>Chegada dos convidados</h3>
+                    <p>Recepção e boas-vindas.</p>
+                </div>
+            </div>
+
+            <div class="program-card">
+                <span class="program-time">14:00 – 15:00</span>
+                <div>
+                    <h3>Almoço e corte do bolo</h3>
+                    <p>Um momento especial para celebrar a Melissa!</p>
+                </div>
+            </div>
+
+            <div class="program-card">
+                <span class="program-time">15:30 – 18:00</span>
+                <div>
+                    <h3>Jogos e diversões</h3>
+                    <p>Uma tarde divertida no jardim!</p>
+                </div>
+            </div>
+            <div class="garden-preview">
+
+    <div class="down-arrow">↓</div>
+
+    <h3>Jardim Dona Berta</h3>
+
+    <img
+    src="images/fundo5.jpg"
+    alt="Jardim Dona Berta em Maputo"
+    class="garden-photo"
+>
+    >
+
+    <p>É aqui que a diversão continua!</p>
+
+</div>
+
+        </div>
+
+        <div class="page-navigation">
+            <button onclick="showWelcomePage()">← Anterior</button>
+
+            <button onclick="nextPage(4)">
+                Seguinte →
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<section class="page" id="page4">
+
+    <div class="final-card">
+
+        <p class="subtitle">MELISSA BULEZA • 12 ANOS</p>
+
+        <h2 id="personalizedTitle">Esperamos por ti!</h2>
+
+            
+
+        <p class="final-message">
+            Será uma alegria celebrar este dia tão especial contigo!
+        </p>
+
+        <div class="location-section">
+
+            <h3>Como chegar à festa?</h3>
+
+            <p>
+                1270 Avenida Eduardo Mondlane,
+                Maputo, Moçambique.
+            </p>
+
+            <a
+                href="https://www.google.com/maps/search/?api=1&query=1270+Avenida+Eduardo+Mondlane%2C+Maputo%2C+Mozambique"
+                target="_blank"
+                class="location-button">
+                Ver localização no Google Maps
+            </a>
+
+        </div>
+
+        <div class="confirmation-section">
+
+            <h3>Confirma a tua presença</h3>
+
+            <input
+                type="text"
+                id="guestName"
+                placeholder="Escreve o teu nome">
+
+            <button onclick="confirmAttendance()">
+                Confirmar pelo WhatsApp
+            </button>
+
+        </div>
+
+        <p class="final-signature">
+            Com carinho,<br>
+            Melissa Buleza
+        </p>
+
+    </div>
+
+</section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
