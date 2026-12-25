@@ -1144,25 +1144,25 @@ body {
 #page1 {
     background:
         linear-gradient(rgba(12, 48, 90, 0.45), rgba(12, 48, 90, 0.45)),
-        url("images/fundo1.jpg") center/cover no-repeat;
+        url("fundo1.jpg") center/cover no-repeat;
 }
 
 #page2 {
     background:
         linear-gradient(rgba(220, 239, 255, 0.65), rgba(255, 255, 255, 0.65)),
-        url("images/fundo2.jpg") center/cover no-repeat;
+        url("fundo2.jpg") center/cover no-repeat;
 }
 
 #page3 {
     background:
         linear-gradient(rgba(220, 239, 255, 0.65), rgba(255, 255, 255, 0.65)),
-        url("images/fundo3.jpg") center/cover no-repeat;
+        url("fundo3.jpg") center/cover no-repeat;
 }
 
 #page4 {
     background:
         linear-gradient(rgba(220, 239, 255, 0.65), rgba(255, 255, 255, 0.65)),
-        url("images/fundo4.jpg") center/cover no-repeat;
+        url("fundo4.jpg") center/cover no-repeat;
 }
 
 /* CORREÇÃO DO FUNDO DA PÁGINA 1 */
@@ -1173,7 +1173,7 @@ body {
             rgba(12, 48, 90, 0.35),
             rgba(12, 48, 90, 0.35)
         ),
-        url("images/fundo1.jpg") center/cover no-repeat !important;
+        url("fundo1.jpg") center/cover no-repeat !important;
 }
 
 /* =====================================
@@ -1195,7 +1195,7 @@ body {
             rgba(80, 139, 190, 0.28),
             rgba(17, 61, 105, 0.48)
         ),
-        url("images/fundo1.jpg") center/cover no-repeat !important;
+        url("fundo1.jpg") center/cover no-repeat !important;
 }
 
 /* Moldura interior */
@@ -1563,7 +1563,7 @@ body {
             rgba(12, 48, 90, 0.38),
             rgba(12, 48, 90, 0.38)
         ),
-        url("images/fundo3.jpg") center/cover no-repeat !important;
+        url("fundo3.jpg") center/cover no-repeat !important;
 
     padding: 35px 18px !important;
 }
@@ -1674,7 +1674,7 @@ body {
     width: 100%;
     background:
         linear-gradient(rgba(12, 48, 90, 0.15), rgba(12, 48, 90, 0.15)),
-        url("images/fundo4.jpg") center center / 100% 100% no-repeat !important;
+        url("fundo4.jpg") center center / 100% 100% no-repeat !important;
     padding: 0 !important;
 }
 
@@ -1689,7 +1689,7 @@ body {
     min-height: 100vh;
     background:
         linear-gradient(rgba(15, 55, 95, 0.35), rgba(15, 55, 95, 0.35)),
-        url("images/fundo4.jpg") center / cover no-repeat !important;
+        url("fundo4.jpg") center / cover no-repeat !important;
 
     justify-content: center;
     align-items: center;
@@ -1791,7 +1791,7 @@ body {
         rgba(20, 65, 110, 0.08),
         rgba(20, 65, 110, 0.08)
     ),
-    url("images/boas-vindas.jpg") center 35% / cover no-repeat;
+    url("boas-vindas.jpg") center 35% / cover no-repeat;
     display: none;
     justify-content: center;
     align-items: center;
