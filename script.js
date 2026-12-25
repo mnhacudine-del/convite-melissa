@@ -1,8 +1,9 @@
 
+// Navegação entre páginas
 function nextPage(pageNumber) {
     showPage(pageNumber);
 }
-// Função responsável pela navegação
+
 function showPage(pageNumber) {
 
     const pages = document.querySelectorAll(".page");
@@ -23,8 +24,42 @@ function showPage(pageNumber) {
     });
 }
 
+// Abrir o convite
+function showWelcomePage() {
 
+    const envelope = document.querySelector(".luxury-envelope");
+
+    if (envelope) {
+        envelope.classList.add("opening");
+    }
+
+    setTimeout(function() {
+
+        document.querySelectorAll(".page").forEach(function(page) {
+            page.classList.remove("active");
+        });
+
+        const welcomePage = document.getElementById("pageWelcome");
+
+        if (welcomePage) {
+            welcomePage.classList.add("active");
+        }
+
+        if (envelope) {
+            envelope.classList.remove("opening");
+        }
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+
+    }, 1200);
+}
+
+// Contagem decrescente
 function updateCountdown() {
+
     const birthday = new Date("2027-01-03T15:00:00+02:00");
     const now = new Date();
 
@@ -52,11 +87,11 @@ function updateCountdown() {
 updateCountdown();
 setInterval(updateCountdown, 1000);
 
+// Confirmação pelo WhatsApp
 function confirmAttendance() {
 
     const nome = document.getElementById("guestName").value.trim();
 
-    // Substitui pelo número de WhatsApp pretendido
     const numeroWhatsApp = "258842565786";
 
     if (nome === "") {
@@ -64,34 +99,11 @@ function confirmAttendance() {
         return;
     }
 
-    const mensagem = `Olá! Gostaria de confirmar a minha presença na festa de aniversário da Melissa Buleza. O meu nome é ${nome}.`;
+    const mensagem =
+        `Olá! Gostaria de confirmar a minha presença na festa de aniversário da Melissa Buleza. O meu nome é ${nome}.`;
 
-    const link = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensagem)}`;
+    const link =
+        `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensagem)}`;
 
     window.open(link, "_blank");
-}
-
-
-function showWelcomePage() {
-
-    const envelope = document.querySelector(".luxury-envelope");
-
-    envelope.classList.add("opening");
-
-    setTimeout(function() {
-
-        document.querySelectorAll(".page").forEach(function(page) {
-            page.classList.remove("active");
-        });
-
-        document.getElementById("pageWelcome").classList.add("active");
-
-        envelope.classList.remove("opening");
-
-        window.scrollTo({
-            top: 0,
-            behavior: "smooth"
-        });
-
-    }, 1200);
 }
