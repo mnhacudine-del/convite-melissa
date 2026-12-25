@@ -2180,3 +2180,101 @@ body {
         flex-basis: 100%;
     }
 }
+
+
+
+/* ORGANIZAÇÃO DA PÁGINA 4 */
+
+#page4 {
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+#page4.active {
+    display: flex;
+}
+
+#page4 .final-card {
+    width: 100%;
+    max-width: 520px;
+    margin: auto;
+    padding: 35px 25px;
+    border-radius: 25px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+#page4 .final-card h2 {
+    margin: 15px 0;
+    font-size: clamp(25px, 5vw, 34px);
+}
+
+#page4 .final-message {
+    margin: 15px 0 25px;
+    line-height: 1.7;
+}
+
+#page4 .location-section,
+#page4 .confirmation-section {
+    width: 100%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 18px;
+    box-sizing: border-box;
+}
+
+#page4 .location-section p {
+    line-height: 1.7;
+    margin: 12px 0 20px;
+    overflow-wrap: anywhere;
+}
+
+#page4 .location-button,
+#page4 .confirmation-section button {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 12px;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#page4 .confirmation-section input {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+#page4 .final-signature {
+    margin-top: 25px;
+    line-height: 1.8;
+}
+
+@media (max-width: 480px) {
+    #page4 {
+        padding: 20px 12px;
+        align-items: flex-start;
+    }
+
+    #page4 .final-card {
+        padding: 25px 16px;
+    }
+
+    #page4 .location-section,
+    #page4 .confirmation-section {
+        padding: 16px;
+    }
+}
