@@ -1,4 +1,3 @@
-
 // Navegação entre páginas
 function nextPage(pageNumber) {
     showPage(pageNumber);
